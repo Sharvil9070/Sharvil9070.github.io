@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shirvil Thakur | Product Designer & Frontend Specialist</title>
+  <meta name="description" content="Shirvil Thakur is a Product Designer & Frontend Specialist crafting calm, high-throughput enterprise platforms, industrial data engines, and no-code builders.">
+  <meta property="og:title" content="Shirvil Thakur | Product Designer & Frontend Specialist">
+  <meta property="og:description" content="Complex systems made calm, clear, and measurable.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+
+  <!-- Fonts: Plus Jakarta Sans + Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       TOP MINIMAL HEADER
+       ════════════════════════════════════════ -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a href="#top" class="topbar__brand">Shirvil<span>.</span></a>
+      <a href="#contact" class="topbar__cta pill-btn--dark" data-snp-fill>Get in touch</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ════════════════════════════════════════
+         01 / HERO SECTION
+         ════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-pill__dot"></span>
+            Open to Product Design &amp; Frontend roles
+          </div>
+
+          <p class="hero__intro">Hello, I am</p>
+          <h1 class="hero__title">
+            <span class="snap-heading">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              Shirvil Thakur,
+            </span><br>
+            a Product Designer
+          </h1>
+
+          <p class="hero__desc">
+            I turn dense industrial telemetry, multi-tier enterprise workflows, and blank-slate no-code builders into calm, intuitive interfaces — then bridge them into production code.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#work" class="pill-btn pill-btn--dark" data-snp-fill>View my work</a>
+            <a href="#contact" class="pill-btn pill-btn--light" data-snp-fill>Say hello</a>
+          </div>
+
+          <p class="trusted__label">Products shipped for teams at</p>
+          <div class="trusted__logos">
+            <span>TechCurve</span>
+            <span>JZero</span>
+            <span>ConQT</span>
+            <span>BEC Chemicals</span>
+            <span>Bio E</span>
+            <span>ALS</span>
+          </div>
+        </div>
+
+        <!-- Resizable Hero Frame + Multiplayer Cursors + 2.5D / 3D Toggle -->
+        <div class="hero__frame-stage">
+          <div class="resizable-frame" id="resizable-frame">
+            <span class="resizable-frame__tag" id="frame-mode-tag"># shirvil-studio.2.5d</span>
+
+            <!-- Floating Role Cursors (dodge user pointer on hover) -->
+            <div class="collab-cursor collab-cursor--lime" id="cursor-pm">
+              <svg width="16" height="20" viewBox="0 0 18 22" fill="none">
+                <path d="M1 1L1 18L5.5 13.5L9.5 20L12 18.5L8 12L15 11.5L1 1Z" fill="#d6ff3f" stroke="#0a0a0a" stroke-width="1.3"/>
+              </svg>
+              <span class="collab-cursor__badge collab-cursor__badge--lime">Visual Designer</span>
+            </div>
+
+            <div class="collab-cursor collab-cursor--dark" id="cursor-dev">
+              <svg width="16" height="20" viewBox="0 0 18 22" fill="none">
+                <path d="M1 1L1 18L5.5 13.5L9.5 20L12 18.5L8 12L15 11.5L1 1Z" fill="#0a0a0a" stroke="#ffffff" stroke-width="1.3"/>
+              </svg>
+              <span class="collab-cursor__badge collab-cursor__badge--dark">UX Researcher</span>
+            </div>
+
+            <!-- 8 Square Resize Handles -->
+            <span class="resize-handle resize-handle--tl" data-dir="tl"></span>
+            <span class="resize-handle resize-handle--tr" data-dir="tr"></span>
+            <span class="resize-handle resize-handle--bl" data-dir="bl"></span>
+            <span class="resize-handle resize-handle--br" data-dir="br"></span>
+            <span class="resize-handle resize-handle--t" data-dir="t"></span>
+            <span class="resize-handle resize-handle--b" data-dir="b"></span>
+            <span class="resize-handle resize-handle--l" data-dir="l"></span>
+            <span class="resize-handle resize-handle--r" data-dir="r"></span>
+
+            <div class="frame-canvas-wrap" id="frame-canvas-wrap">
+              <!-- Multi-Layer CSS 3D Tilt (Clean BG + Cutout Subject) -->
+              <div class="frame-canvas-stage" id="stage-25d">
+                <img src="assets/hero-bg.jpg" alt="Low-poly mountain sunset background" class="layer-bg">
+                <img src="assets/hero-subject.png" alt="Shirvil Thakur portrait" class="layer-subject">
+                <div class="layer-sheen" id="layer-sheen"></div>
+              </div>
+
+              <div class="frame-overlay-caption">
+                <span>NAGPUR, INDIA · 4 YRS EXP</span>
+                <span>MOVE TO TILT</span>
+              </div>
+            </div>
+
+            <span class="resizable-frame__dims" id="frame-dims">440 × 520</span>
+          </div>
+          <p class="resizable-frame__hint" id="resize-hint">Drag a handle to resize me</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         02 / SELECTED WORKS (CAROUSEL DEFAULT + GRID TOGGLE)
+         ════════════════════════════════════════ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">
+            <span class="snap-heading">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              Selected works
+            </span>
+          </h2>
+          <div class="view-controls">
+            <button class="pill-btn pill-btn--light is-hidden" id="toggle-all-works" data-snp-fill style="display:none;">Show all 6 works</button>
+            <div class="view-switch" role="tablist" aria-label="Selected works view">
+              <button class="view-switch__btn active" id="view-carousel-btn" data-view="carousel" role="tab" aria-selected="true">Carousel</button>
+              <button class="view-switch__btn" id="view-grid-btn" data-view="grid" role="tab" aria-selected="false">Grid</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Default: WebGL2 BendCarousel -->
+      <div class="bend-stage work-panel" id="bend-carousel" role="region" aria-label="Project screenshot carousel">
+        <canvas class="bend-canvas" id="bend-canvas"></canvas>
+        <canvas class="bend-canvas bend-canvas--top" id="bend-canvas-top"></canvas>
+
+        <div class="bend-pill" id="bend-pill" aria-hidden="true">
+          <span class="bend-pill__dot"></span>
+          <span>View case study</span>
+        </div>
+
+        <div class="bend-caption" id="bend-caption" aria-live="polite">
+          <span>
+            <span id="bend-title"></span>
+            <span class="bend-caption__tag" id="bend-tag"></span>
+          </span>
+          <span class="bend-caption__index" id="bend-index">01 / 06</span>
+        </div>
+      </div>
+
+      <!-- Alternate: 2x2 Grid View -->
+      <div class="container work-panel is-hidden" id="work-grid-panel">
+        <div class="works-grid" id="works-grid">
+          <article class="work-card" data-case="jzero">
+            <div class="work-card__thumb">
+              <img src="assets/project-jzero.jpg" alt="JZero Engineering Data Engine" loading="lazy">
+              <span class="work-card__pill">−35% triage time</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">JZero</h3>
+              <span class="work-card__cat">Industrial SaaS · 2025</span>
+            </div>
+            <p class="work-card__desc">An engineering intelligence workspace turning live plant telemetry and 500-page manuals into fast diagnostics.</p>
+          </article>
+
+          <article class="work-card" data-case="magicwand">
+            <div class="work-card__thumb">
+              <img src="assets/project-magicwand.jpg" alt="ConQT MagicWand No-Code Studio" loading="lazy">
+              <span class="work-card__pill">3 mo early</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">ConQT MagicWand</h3>
+              <span class="work-card__cat">No-Code Builder · 2024</span>
+            </div>
+            <p class="work-card__desc">A visual app studio with drag-and-drop layouts, relational database modeling, and node-based automation.</p>
+          </article>
+
+          <article class="work-card" data-case="superstarr">
+            <div class="work-card__thumb">
+              <img src="assets/project-superstarr.jpg" alt="Superstarr Social Karaoke" loading="lazy">
+              <span class="work-card__pill">+25% retention</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">Superstarr</h3>
+              <span class="work-card__cat">Mobile App · 2023</span>
+            </div>
+            <p class="work-card__desc">A social karaoke experience redesigned from heatmap and Maze data to get singers on stage in two taps.</p>
+          </article>
+
+          <article class="work-card" data-case="vms">
+            <div class="work-card__thumb">
+              <img src="assets/project-vms.jpg" alt="ConQT VMS Procurement" loading="lazy">
+              <span class="work-card__pill">+20% efficiency</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">ConQT VMS</h3>
+              <span class="work-card__cat">Enterprise B2B · 2024</span>
+            </div>
+            <p class="work-card__desc">Modular vendor compliance and multi-tier procurement workflows built for BEC Chemicals and Bio E.</p>
+          </article>
+
+          <article class="work-card extra-work" data-case="als" style="display:none;">
+            <div class="work-card__thumb">
+              <img src="assets/project-als.jpg" alt="ALS Automated Reporting" loading="lazy">
+              <span class="work-card__pill">0 copy errors</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">ALS Report Engine</h3>
+              <span class="work-card__cat">Automation · 2024</span>
+            </div>
+            <p class="work-card__desc">Automated SQL-to-WYSIWYG compliance reporting that replaced hours of error-prone manual copy-pasting.</p>
+          </article>
+
+          <article class="work-card extra-work" data-case="heartyhelper" style="display:none;">
+            <div class="work-card__thumb">
+              <img src="assets/project-heartyhelper.jpg" alt="HeartyHelper Marketplace" loading="lazy">
+              <span class="work-card__pill">−12% checkout</span>
+            </div>
+            <div class="work-card__meta">
+              <h3 class="work-card__title">HeartyHelper</h3>
+              <span class="work-card__cat">Marketplace · 2023</span>
+            </div>
+            <p class="work-card__desc">A trust-first domestic service platform with upfront verification badges and a 3-step booking flow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         03 / ABOUT BANNER (#ececec)
+         ════════════════════════════════════════ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-banner">
+          <div class="polaroid-card">
+            <div class="polaroid-card__visual">
+              <div class="polaroid-card__monogram">ST</div>
+              <div class="polaroid-card__sub">MECH. ENG → PRODUCT DESIGN</div>
+            </div>
+            <div class="polaroid-card__caption">Shirvil Thakur</div>
+            <div class="polaroid-card__role">Product Designer &amp; Frontend · Nagpur, India</div>
+          </div>
+
+          <div>
+            <p class="about-banner__quote">
+              From first concept to production code, I design digital products that look considered, feel effortless, and move real metrics.
+            </p>
+            <p class="about-banner__body">
+              My background in mechanical engineering trained me to spot bottlenecks and failure modes early. Across 4 years at TechCurve Pvt Ltd (Nov 2022 – Oct 2026), I've paired user research (Maze, Hotjar) with scalable Figma design systems and HTML/CSS/JS craft — cutting developer handoff time by 18%.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="Shirvil_Thakur_Resume.docx" class="pill-btn pill-btn--dark" data-snp-fill download>Download Resume (.docx)</a>
+              <a href="#process" class="pill-btn pill-btn--light" data-snp-fill>See how I work</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         04 / CAPABILITIES (4-COLUMN GRID)
+         ════════════════════════════════════════ -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">
+            <span class="snap-heading">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              What I can help you with
+            </span>
+          </h2>
+          <p class="section-head__sub">
+            From zero-to-one product architecture to scalable component tokens and rapid frontend builds.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <a href="#contact" class="service-card">
+            <div class="service-card__art">
+              <img src="assets/project-superstarr.jpg" alt="Product & UX Strategy" loading="lazy">
+              <div class="service-card__shade"></div>
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Product &amp; UX Strategy</h3>
+              <p class="service-card__desc">Usability testing (Maze), heatmap audits (Hotjar), information architecture, and A/B experiments.</p>
+              <span class="service-card__badge">Focus: Clarity</span>
+            </div>
+          </a>
+
+          <a href="#contact" class="service-card">
+            <div class="service-card__art">
+              <img src="assets/project-jzero.jpg" alt="Data & Enterprise UI" loading="lazy">
+              <div class="service-card__shade"></div>
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Data &amp; Enterprise UI</h3>
+              <p class="service-card__desc">High-density telemetry dashboards, multi-tier approval flows, and complex B2B SaaS workflows.</p>
+              <span class="service-card__badge">Impact: −35% triage</span>
+            </div>
+          </a>
+
+          <a href="#contact" class="service-card">
+            <div class="service-card__art">
+              <img src="assets/project-vms.jpg" alt="Design Systems" loading="lazy">
+              <div class="service-card__shade"></div>
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Design Systems</h3>
+              <p class="service-card__desc">Scalable Figma libraries, design tokens, and spec documentation that cut dev handoff by 18%.</p>
+              <span class="service-card__badge">Focus: Velocity</span>
+            </div>
+          </a>
+
+          <a href="#contact" class="service-card">
+            <div class="service-card__art">
+              <img src="assets/project-magicwand.jpg" alt="Frontend & No-Code" loading="lazy">
+              <div class="service-card__shade"></div>
+            </div>
+            <div class="service-card__content">
+              <h3 class="service-card__title">Frontend &amp; No-Code</h3>
+              <p class="service-card__desc">Production HTML, CSS, JS, Framer, and Webflow builds paired with crisp brand collateral.</p>
+              <span class="service-card__badge">Stack: Code + Framer</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         05 / PROTOTYPE-WIRED PROCESS
+         ════════════════════════════════════════ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">
+            <span class="snap-heading">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              How I shape every product
+            </span>
+          </h2>
+          <p class="section-head__sub">
+            Every engagement follows a clear sequence — wired up like a prototype from research to handoff.
+          </p>
+        </div>
+
+        <div class="process-flow" id="process-flow">
+          <svg class="process-wires" id="process-wires" aria-hidden="true"></svg>
+
+          <article class="process-card process-card--left process-card--r1" data-step="1">
+            <div class="process-card__text">
+              <div class="process-card__num">01 / INTERROGATE</div>
+              <div>
+                <h3 class="process-card__title">Understand the friction before solutions</h3>
+                <p class="process-card__desc">Shadow real operators, review support tickets, and study heatmaps so we solve the real bottleneck.</p>
+              </div>
+            </div>
+            <div class="process-card__media">
+              <img src="assets/project-jzero.jpg" alt="Research & telemetry analysis" loading="lazy">
+            </div>
+          </article>
+
+          <article class="process-card process-card--right process-card--r2" data-step="2">
+            <div class="process-card__text">
+              <div class="process-card__num">02 / ARCHITECT</div>
+              <div>
+                <h3 class="process-card__title">Shape clear, considered systems</h3>
+                <p class="process-card__desc">Model data, permissions, and edge cases before touching color or visual polish.</p>
+              </div>
+            </div>
+            <div class="process-card__media">
+              <img src="assets/project-magicwand.jpg" alt="System architecture & UI flows" loading="lazy">
+            </div>
+          </article>
+
+          <article class="process-card process-card--left process-card--r3" data-step="3">
+            <div class="process-card__text">
+              <div class="process-card__num">03 / PROTOTYPE</div>
+              <div>
+                <h3 class="process-card__title">Build with craft, clarity &amp; code</h3>
+                <p class="process-card__desc">Test real timing and motion in interactive Figma flows and live HTML/CSS/JS sandboxes.</p>
+              </div>
+            </div>
+            <div class="process-card__media">
+              <img src="assets/project-superstarr.jpg" alt="Interactive prototyping" loading="lazy">
+            </div>
+          </article>
+
+          <article class="process-card process-card--right process-card--r4" data-step="4">
+            <div class="process-card__text">
+              <div class="process-card__num">04 / HANDOFF</div>
+              <div>
+                <h3 class="process-card__title">Ship tokens &amp; measure impact</h3>
+                <p class="process-card__desc">Deliver clean component specs, partner through QA, and track retention and task speed.</p>
+              </div>
+            </div>
+            <div class="process-card__media">
+              <img src="assets/project-vms.jpg" alt="Developer handoff & metrics" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+         06 / SHIP LOG & NOTES (3-COLUMN)
+         ════════════════════════════════════════ -->
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">
+            <span class="snap-heading">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              Track record &amp; craft notes
+            </span>
+          </h2>
+          <p class="section-head__sub">Nov 2022 — Oct 2026 · TechCurve Pvt Ltd (Remote)</p>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <div class="note-card__meta">
+              <span class="note-card__tag">2025 — Oct 2026</span>
+              <span>Product Designer</span>
+            </div>
+            <h3 class="note-card__title">JZero &amp; ConQT MagicWand</h3>
+            <p class="note-card__desc">Led end-to-end product design for industrial telemetry diagnostics (−35% investigation time) and a full visual no-code studio.</p>
+          </article>
+
+          <article class="note-card">
+            <div class="note-card__meta">
+              <span class="note-card__tag">2022 — 2024</span>
+              <span>UI/UX &amp; Graphic</span>
+            </div>
+            <h3 class="note-card__title">Enterprise ERP, VMS &amp; Consumer</h3>
+            <p class="note-card__desc">Overhauled ConQT VMS (+20% efficiency), ALS reporting automation, Superstarr (+25% retention), and HeartyHelper (−12% checkout).</p>
+          </article>
+
+          <article class="note-card">
+            <div class="note-card__meta">
+              <span class="note-card__tag">Systems</span>
+              <span>Design + Brand</span>
+            </div>
+            <h3 class="note-card__title">Tokens &amp; Brand Collateral</h3>
+            <p class="note-card__desc">Built unified Figma component tokens (−18% dev handoff) alongside email templates, sales brochures, standees, and social campaigns.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ════════════════════════════════════════
+       07 / DARK ROUNDED FOOTER
+       ════════════════════════════════════════ -->
+  <footer class="footer-wrap" id="contact">
+    <div class="footer-dark">
+      <div class="footer-dark__top">
+        <div>
+          <h2 class="footer-dark__title">
+            <span class="snap-heading snap-heading--dark">
+              <span class="snap-vline snap-vline--left"></span>
+              <span class="snap-vline snap-vline--right"></span>
+              Let's work together.
+            </span>
+          </h2>
+          <p class="footer-dark__sub">Available for Product Design &amp; Frontend roles — I reply fast.</p>
+          <div class="footer-dark__ctas">
+            <button class="pill-btn pill-btn--lime" id="copy-email-btn" data-snp-fill>Start a project (Copy Email)</button>
+            <a href="mailto:thakurshirvil@gmail.com" class="pill-btn pill-btn--dark-outline" data-snp-fill>thakurshirvil@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="footer-dark__cols">
+          <div>
+            <div class="footer-col__label">Pages</div>
+            <ul class="footer-col__links">
+              <li><a href="#work">Selected works</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#capabilities">Capabilities</a></li>
+              <li><a href="#process">Process</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col__label">Info</div>
+            <ul class="footer-col__links">
+              <li><a href="Shirvil_Thakur_Resume.docx" download>Resume (.docx)</a></li>
+              <li><a href="tel:+919370571847">+91 9370571847</a></li>
+              <li><span>Nagpur, India</span></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-col__label">Social</div>
+            <ul class="footer-col__links">
+              <li><a href="https://www.linkedin.com/in/shirvil-thakur" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+              <li><a href="mailto:thakurshirvil@gmail.com">Email ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-dark__meta">
+        <span>© 2026 Shirvil Thakur</span>
+        <span id="nagpur-clock">--:-- in Nagpur, India</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+
+      <div class="footer-dark__watermark" aria-hidden="true">Shirvil Thakur</div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Canvas Dock -->
+  <nav class="bottom-dock" id="bottom-dock" aria-label="Quick Canvas Navigation">
+    <a href="#top" class="dock-item active" data-tooltip="Home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.07 17 2.51-7.39L21 11.07z"/></svg>
+    </a>
+    <a href="#work" class="dock-item" data-tooltip="Work" aria-label="Work">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg>
+    </a>
+    <a href="#about" class="dock-item" data-tooltip="About" aria-label="About">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </a>
+    <a href="#process" class="dock-item" data-tooltip="Process" aria-label="Process">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+    </a>
+    <a href="#contact" class="dock-item" data-tooltip="Contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    </a>
+    <span class="dock-zoom">100%</span>
+  </nav>
+
+  <!-- Case Study Drawer -->
+  <div class="case-backdrop" id="case-backdrop"></div>
+  <aside class="case-drawer" id="case-drawer" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="case-drawer__head">
+      <div>
+        <div id="drawer-cat" style="font-family:var(--font-mono);font-size:0.7rem;color:var(--snap-red);font-weight:600;">CASE STUDY</div>
+        <h3 id="drawer-title" style="font-family:var(--font-display);font-size:1.25rem;font-weight:700;">Project</h3>
+      </div>
+      <button class="case-drawer__close" id="drawer-close" aria-label="Close">✕</button>
+    </div>
+    <div class="case-drawer__body" id="drawer-body"></div>
+  </aside>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
